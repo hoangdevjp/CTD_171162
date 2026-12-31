@@ -1,0 +1,7 @@
+program Many;
+var x : integer;
+procedure Ten(a : integer; b : integer; c : integer; d : integer;
+              e : integer; f : integer; g : integer; h : integer;
+              i : integer; var j : integer);
+begin j := a + b + c + d + e + f + g + h + i end;
+begin x := 0; call Ten(1,2,3,4,5,6,7,8,9,x); call WRITEI(x) end.

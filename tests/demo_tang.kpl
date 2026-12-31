@@ -1,0 +1,7 @@
+program Tang;
+var x : integer;
+begin
+  x := READI;
+  x := x + 10;
+  call WRITEI(x); call WRITELN
+end.

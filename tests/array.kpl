@@ -1,0 +1,9 @@
+program ArrayTest;
+var a : array(.3.) of array(.4.) of integer; i : integer;
+procedure Inc(var v : integer; d : integer);
+begin v := v + d end;
+begin
+  i := 2; a(.i.)(.3.) := 7;
+  call Inc(a(.2.)(.3.),5);
+  call WRITEI(a(.i.)(.3.)); call WRITELN
+end.

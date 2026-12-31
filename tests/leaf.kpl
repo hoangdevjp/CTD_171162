@@ -1,0 +1,7 @@
+program Result;
+function F(x : integer; y : integer) : integer;
+begin
+  F := x * y;
+  if x > 0 then F := x + y
+end;
+begin call WRITEI(F(4,2)); call WRITELN; call WRITEI(F(-4,2)); call WRITELN end.

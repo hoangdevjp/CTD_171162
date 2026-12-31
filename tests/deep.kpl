@@ -1,0 +1,9 @@
+program Depth;
+var x : integer;
+function Twice(n : integer) : integer;
+begin Twice := n * 2 end;
+begin
+  x := READI;
+  call WRITEI(x + (x + (x + (x + (x + (x + Twice(Twice(x))))))));
+  call WRITELN
+end.

@@ -1,0 +1,105 @@
+{
+  "example1": [
+    ""
+  ],
+  "example2": [
+    ""
+  ],
+  "example3": [
+    "A\nA\nA\nA\n"
+  ],
+  "example4": [
+    "3\n4\n5\n6\nn\n"
+  ],
+  "example5": [
+    ""
+  ],
+  "example6": [
+    ""
+  ],
+  "example7": [
+    ""
+  ],
+  "example8": [
+    "2\n2\n2\n1\n2\n3\n4\n5\n6\n7\n8\n"
+  ],
+  "example9": [
+    "10\n5\n"
+  ],
+  "swap": [
+    "3\n7\n",
+    "-12\n0\n"
+  ],
+  "increment": [
+    "5\n"
+  ],
+  "squares": [
+    "4\n",
+    "0\n",
+    "7\n"
+  ],
+  "fold": [
+    "5\n"
+  ],
+  "deep": [
+    "3\n"
+  ],
+  "alias": [
+    ""
+  ],
+  "args10": [
+    ""
+  ],
+  "order": [
+    ""
+  ],
+  "compare": [
+    "-1\n",
+    "0\n",
+    "1\n"
+  ],
+  "array": [
+    ""
+  ],
+  "bigframe": [
+    "7\n"
+  ],
+  "loops": [
+    ""
+  ],
+  "divide": [
+    "-5\n",
+    "0\n"
+  ],
+  "chars": [
+    "B\n"
+  ],
+  "fib": [
+    "8\n"
+  ],
+  "fixed4": [
+    "3\n4\n5\n6\nn\n"
+  ],
+  "demo_tang": [
+    "5\n"
+  ],
+  "demo_tongbp": [
+    "6\n",
+    "3\n"
+  ],
+  "demo_swap": [
+    "9\n2\n"
+  ],
+  "nested": [
+    ""
+  ],
+  "targets": [
+    ""
+  ],
+  "leaf": [
+    ""
+  ],
+  "refloop": [
+    ""
+  ]
+}

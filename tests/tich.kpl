@@ -1,0 +1,12 @@
+program Tich;
+var n : integer; i : integer; p : integer;
+
+function Tang(x : integer) : integer;
+begin Tang := x + 1 end;
+
+begin
+  n := READI;  p := 1;
+  for i := 1 to n do
+    if i > 2 then p := p * Tang(i);
+  call WRITEI(p); call WRITELN
+end.

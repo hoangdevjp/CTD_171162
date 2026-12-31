@@ -1,0 +1,3 @@
+program DivTest;
+var n : integer;
+begin n := READI; call WRITEI(42 / n); call WRITELN end.

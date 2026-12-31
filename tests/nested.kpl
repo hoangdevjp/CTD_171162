@@ -1,0 +1,18 @@
+program Nested;
+var total : integer;
+procedure Outer(n : integer);
+var x : integer;
+  procedure Add(y : integer);
+    procedure Inner;
+    begin x := x + y; total := total + x end;
+  begin call Inner end;
+  procedure Forward;
+  begin call Add(n) end;
+begin
+  x := 2;
+  call Forward;
+  call Add(1);
+  call WRITEI(x);
+  call WRITELN
+end;
+begin total := 1; call Outer(3); call WRITEI(total); call WRITELN end.

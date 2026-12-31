@@ -1,0 +1,9 @@
+program Order;
+var x : integer;
+function Next : integer;
+begin x := x + 1; Next := x end;
+function Join(a : integer; b : integer) : integer;
+begin Join := a * 10 + b end;
+begin x := 0; call WRITEI(Join(Next,Next)); call WRITELN;
+  call WRITEI(x + Next); call WRITELN
+end.

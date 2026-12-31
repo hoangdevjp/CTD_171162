@@ -1,0 +1,7 @@
+program Alias;
+var x : integer;
+procedure Mix(var a : integer; var b : integer);
+begin a := a + 1; b := b + a end;
+procedure Pass(var z : integer);
+begin call Mix(z,z) end;
+begin x := 4; call Pass(x); call WRITEI(x); call WRITELN end.

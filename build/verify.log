@@ -1,0 +1,54 @@
+20 matching diagnostics
+example1 V4 8 B PASS
+example1 V1 20 B PASS
+example1 V2 20 B PASS
+example1 V3 20 B PASS
+example2 V1 468 B PASS
+example2 V2 368 B PASS
+example2 V4 180 B PASS
+example2 V3 212 B PASS
+example3 V2 1012 B PASS
+example3 V1 1268 B PASS
+example3 V4 420 B PASS
+example3 V3 500 B PASS
+example4 V1 1168 B UNDEFINED
+example5 V1 64 B PASS
+example6 V1 240 B PASS
+Traceback (most recent call last):
+  File "Q:\Downloads\CT_Dich_Lab\KPL_Direct\tools\check.py", line 136, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "Q:\Downloads\CT_Dich_Lab\KPL_Direct\tools\check.py", line 114, in main
+    rows=[r for group in pool.map(task,jobs) for r in group]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Q:\Downloads\CT_Dich_Lab\KPL_Direct\tools\check.py", line 114, in <listcomp>
+    rows=[r for group in pool.map(task,jobs) for r in group]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Q:\Downloads\CT_Dich_Lab\KPL_Direct\tools\check.py", line 42, in task
+    run([folder/('kplc'+SUFFIX),TEST/(name+'.kpl'),asm])
+  File "Q:\Downloads\CT_Dich_Lab\KPL_Direct\tools\check.py", line 21, in run
+    r = sp.run(cmd, input=data, text=True, capture_output=True, timeout=35, cwd=ROOT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1630, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '[WindowsPath('Q:/Downloads/CT_Dich_Lab/KPL_Direct/Code_Version2/kplc.exe'), WindowsPath('Q:/Downloads/CT_Dich_Lab/KPL_Direct/tests/example4.kpl'), WindowsPath('Q:/Downloads/CT_Dich_Lab/KPL_Direct/Code_Version2/asm/example4.s')]' timed out after 35 seconds

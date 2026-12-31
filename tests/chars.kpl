@@ -1,0 +1,3 @@
+program Letters;
+var c : char;
+begin c := READC; call WRITEC(c); call WRITEC('!'); call WRITELN end.

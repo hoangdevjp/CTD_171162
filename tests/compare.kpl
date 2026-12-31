@@ -1,0 +1,12 @@
+program Branch;
+var x : integer;
+begin
+  x := READI;
+  if x = 0 then call WRITEC('A') else call WRITEC('a');
+  if x != 0 then call WRITEC('B') else call WRITEC('b');
+  if x < 0 then call WRITEC('C') else call WRITEC('c');
+  if x <= 0 then call WRITEC('D') else call WRITEC('d');
+  if x > 0 then call WRITEC('E') else call WRITEC('e');
+  if x >= 0 then call WRITEC('F') else call WRITEC('f');
+  call WRITELN
+end.

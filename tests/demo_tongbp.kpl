@@ -1,0 +1,11 @@
+program TongBP;
+var n : integer; i : integer; s : integer;
+function BP(x : integer) : integer;
+begin BP := x * x end;
+begin
+  n := READI;
+  s := 0;
+  for i := 1 to n do
+    if i > 3 then s := s + BP(i);
+  call WRITEI(s); call WRITELN
+end.

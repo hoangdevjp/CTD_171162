@@ -1,0 +1,7 @@
+program RefLoop;
+var z : integer; sum : integer;
+procedure Inc(var x : integer; step : integer);
+begin x := x + step end;
+procedure Acc(var i : integer);
+begin for i := 1 to 5 do call Inc(sum,i) end;
+begin sum := 0; call Acc(z); call WRITEI(sum); call WRITELN; call WRITEI(z); call WRITELN end.

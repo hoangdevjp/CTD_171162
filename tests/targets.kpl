@@ -1,0 +1,11 @@
+program Targets;
+var x : integer; y : integer;
+function Two : integer;
+begin Two := 2 end;
+begin
+  x := 5; y := 3;
+  x := Two + x * y;
+  y := x * y + y;
+  x := (x + 2) * x;
+  call WRITEI(x); call WRITELN; call WRITEI(y); call WRITELN
+end.

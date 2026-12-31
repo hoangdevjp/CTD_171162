@@ -1,0 +1,9 @@
+program Loops;
+var x : integer; arr : array(.2.) of integer; i : integer;
+begin
+  i := 0; x := 0;
+  for arr(.i.) := 1 to 4 do x := x + arr(.0.);
+  while x > 7 do x := x - 1;
+  for i := 3 to 1 do x := 0;
+  call WRITEI(x); call WRITELN
+end.

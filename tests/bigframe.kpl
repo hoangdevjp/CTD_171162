@@ -1,0 +1,6 @@
+program Big;
+var a : array(.600.) of integer; x : integer;
+begin
+  x := READI; a(.599.) := x + 2048;
+  call WRITEI(a(.599.) + 4096); call WRITELN
+end.

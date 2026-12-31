@@ -1,0 +1,7 @@
+program Increase;
+var x : integer;
+begin
+  x := READI;
+  x := x + 1;
+  call WRITEI(x); call WRITELN
+end.

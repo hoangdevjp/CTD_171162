@@ -1,0 +1,7 @@
+program Fold;
+var x : integer;
+begin
+  x := READI;
+  x := (x + 3 * 4) * 8 - (17 - 5) / 3;
+  call WRITEI(x); call WRITELN
+end.

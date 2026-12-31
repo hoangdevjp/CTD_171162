@@ -1,0 +1,50 @@
+V1 - stack code for the entire program
+0:  J 1
+1:  INT 5
+2:  LA 0,4
+3:  RI
+4:  ST
+5:  LA 0,4
+6:  LV 0,4
+7:  LC 1
+8:  AD
+9:  ST
+10:  LV 0,4
+11:  WRI
+12:  WLN
+13:  HL
+
+V1 - x := x + 1 | 13 instructions | 10 lw/sw
+    addi t5, s0, 16
+    sw t5, 20(s0)
+    lw t5, 16(s0)
+    sw t5, 24(s0)
+    li t5, 1
+    sw t5, 28(s0)
+    lw t5, 24(s0)
+    lw t6, 28(s0)
+    add t5, t5, t6
+    sw t5, 24(s0)
+    lw t5, 20(s0)
+    lw t6, 24(s0)
+    sw t6, 0(t5)
+
+V2 - x := x + 1 | 10 instructions | 8 lw/sw
+    lw t5, 16(s0)
+    sw t5, 20(s0)
+    li t5, 1
+    sw t5, 24(s0)
+    lw t5, 20(s0)
+    lw t6, 24(s0)
+    add t5, t5, t6
+    sw t5, 20(s0)
+    lw t5, 20(s0)
+    sw t5, 16(s0)
+
+V3 - x := x + 1 | 3 instructions | 2 lw/sw
+    lw t0, 16(s0)
+    addi t0, t0, 1
+    sw t0, 16(s0)
+
+V4 - x := x + 1 | 1 instruction | 0 lw/sw
+    addi s1, s1, 1
